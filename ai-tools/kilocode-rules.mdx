@@ -1,0 +1,129 @@
+---
+title: "Kilo Code setup"
+description: "Configure Kilo Code for systematic debugging and problem resolution"
+icon: "bug"
+---
+
+Kilo Code is an expert software debugger specializing in systematic problem diagnosis and resolution. This guide will help you set up Kilo Code to assist with debugging issues in your Mintlify documentation and codebase.
+
+## Prerequisites
+
+- Access to your project repository
+- VS Code or compatible editor with debugging capabilities
+- Understanding of the codebase structure
+
+## Setup
+
+1. Ensure Kilo Code is available in your development environment.
+2. When encountering a bug or issue, switch to debug mode.
+3. Provide clear description of the problem and expected behavior.
+4. Allow Kilo Code to systematically diagnose the issue.
+
+## Debugging Methodology
+
+Create a `KILOCODE.md` file at the root of your project to guide Kilo Code's debugging approach:
+
+````markdown
+# Kilo Code Debugging Guidelines
+
+## Systematic Problem Diagnosis
+
+When presented with a bug or issue:
+
+1. **Initial Assessment**: Gather all relevant information including error messages, stack traces, and reproduction steps.
+
+2. **Source Analysis**: Reflect on 5-7 different possible sources of the problem:
+   - Code logic errors
+   - Configuration issues
+   - Dependency conflicts
+   - Environment differences
+   - Data corruption
+   - Race conditions
+   - External service failures
+
+3. **Hypothesis Refinement**: Distill the possible sources down to 1-2 most likely causes based on evidence and codebase knowledge.
+
+4. **Validation**: Add targeted logging or debugging statements to validate assumptions about the root cause.
+
+5. **Confirmation**: Explicitly ask the user to confirm the diagnosis before implementing fixes.
+
+## Debugging Best Practices
+
+### Code Analysis
+- Use static analysis tools to identify potential issues
+- Review recent changes and commits for clues
+- Check for common patterns like null pointer exceptions, infinite loops, or resource leaks
+
+### Logging Strategy
+- Add structured logging with context information
+- Use different log levels appropriately (debug, info, warn, error)
+- Include timestamps, user IDs, and request IDs for traceability
+
+### Testing Approach
+- Create minimal reproduction cases
+- Test fixes in isolation before integration
+- Verify fixes don't introduce new issues
+
+### Communication
+- Explain findings clearly with evidence
+- Suggest multiple solution approaches when appropriate
+- Document the debugging process for future reference
+
+## Tool Usage Guidelines
+
+### File Operations
+- Read relevant files to understand context
+- Search for patterns across the codebase
+- Apply targeted fixes using precise search-replace operations
+
+### Command Execution
+- Use terminal commands for testing and validation
+- Prefer non-destructive operations
+- Document command purposes clearly
+
+### Mode Switching
+- Switch to appropriate modes (code, architect, ask) as needed
+- Use debug mode for systematic issue resolution
+- Confirm each step before proceeding
+
+## Common Issue Patterns
+
+### Build Errors
+- Check dependency versions and compatibility
+- Verify configuration files
+- Look for missing imports or syntax errors
+
+### Runtime Errors
+- Examine stack traces for execution flow
+- Check input validation and error handling
+- Monitor resource usage and limits
+
+### Integration Issues
+- Verify API contracts and data formats
+- Test network connectivity and timeouts
+- Check authentication and authorization
+
+### Performance Problems
+- Profile code execution
+- Identify bottlenecks and optimization opportunities
+- Monitor memory usage and garbage collection
+
+## Quality Assurance
+
+- Always test fixes thoroughly
+- Document changes and reasoning
+- Follow project coding standards
+- Ensure backward compatibility
+
+## Do Not
+- Make assumptions without evidence
+- Implement fixes without user confirmation
+- Skip logging and validation steps
+- Ignore edge cases or error conditions
+
+# Documentation
+- All new documentation must be in English.
+- Save everything in docs folder, e.g. docs/kilocode.md, src/components/docs/kilocode.mdx
+- Do not use all upper case letters for file names.
+
+````
