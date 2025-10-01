@@ -15,16 +15,20 @@ Follow these steps to install and run Mintlify on your operating system.
 <Step title="Install the Mintlify CLI">
 
 ```bash
-npm i -g mint
+bun add mint
 ```
 </Step>
 
 <Step title="Preview locally">
 
+```bash
+bunx mint dev
+```
+</Step>
 Navigate to your docs directory where your `docs.json` file is located, and run the following command:
 
 ```bash
-mint dev
+bunx mint dev
 ```
 
 A local preview of your documentation will be available at `http://localhost:3000`.
@@ -51,7 +55,7 @@ Port 3000 is already in use. Trying 3001 instead.
 Please note that each CLI release is associated with a specific version of Mintlify. If your local preview does not align with the production version, please update the CLI:
 
 ```bash
-npm mint update
+bunx mint update
 ```
 
 ## Validating links
